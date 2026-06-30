@@ -1,0 +1,282 @@
+﻿{
+    "observacao":  "Bateria executada com sucesso.",
+    "projeto":  "projeto-bigdata-ricardo",
+    "escalabilidade_3_workers":  {
+                                     "teste":  "escalabilidade",
+                                     "formato_origem":  "parquet",
+                                     "workers_esperados":  3,
+                                     "status":  "sucesso",
+                                     "workers_ativos":  3,
+                                     "grupos_calculados":  25,
+                                     "tempos_segundos":  {
+                                                             "leitura":  53.5505,
+                                                             "agregacao":  15.3394,
+                                                             "total":  68.8898
+                                                         },
+                                     "top_5_agregacoes":  [
+                                                              {
+                                                                  "categoria":  "alimentos",
+                                                                  "regiao":  "centro",
+                                                                  "valor_total":  1148212.81,
+                                                                  "valor_medio":  2651.76,
+                                                                  "total_transacoes":  433
+                                                              },
+                                                              {
+                                                                  "categoria":  "moveis",
+                                                                  "regiao":  "sul",
+                                                                  "valor_total":  1072613.01,
+                                                                  "valor_medio":  2494.45,
+                                                                  "total_transacoes":  430
+                                                              },
+                                                              {
+                                                                  "categoria":  "moveis",
+                                                                  "regiao":  "norte",
+                                                                  "valor_total":  1066337.36,
+                                                                  "valor_medio":  2497.28,
+                                                                  "total_transacoes":  427
+                                                              },
+                                                              {
+                                                                  "categoria":  "moveis",
+                                                                  "regiao":  "leste",
+                                                                  "valor_total":  1048176.8,
+                                                                  "valor_medio":  2507.6,
+                                                                  "total_transacoes":  418
+                                                              },
+                                                              {
+                                                                  "categoria":  "livros",
+                                                                  "regiao":  "centro",
+                                                                  "valor_total":  1044425.08,
+                                                                  "valor_medio":  2440.25,
+                                                                  "total_transacoes":  428
+                                                              }
+                                                          ]
+                                 },
+    "resiliencia":  {
+                        "teste":  "resiliencia",
+                        "particoes":  16,
+                        "iteracoes":  5,
+                        "detalhes_iteracoes":  [
+                                                   {
+                                                       "iteracao":  1,
+                                                       "grupos_calculados":  6063,
+                                                       "tempo_segundos":  22.2455
+                                                   },
+                                                   {
+                                                       "iteracao":  2,
+                                                       "grupos_calculados":  6063,
+                                                       "tempo_segundos":  1.2684
+                                                   },
+                                                   {
+                                                       "iteracao":  3,
+                                                       "grupos_calculados":  6063,
+                                                       "tempo_segundos":  1.0396
+                                                   },
+                                                   {
+                                                       "iteracao":  4,
+                                                       "grupos_calculados":  6063,
+                                                       "tempo_segundos":  0.8501
+                                                   },
+                                                   {
+                                                       "iteracao":  5,
+                                                       "grupos_calculados":  6063,
+                                                       "tempo_segundos":  0.7508
+                                                   }
+                                               ],
+                        "tempos_segundos":  {
+                                                "total":  26.1548,
+                                                "media_por_iteracao":  5.231
+                                            },
+                        "status":  "sucesso"
+                    },
+    "ingestao":  {
+                     "teste":  "ingestao_conversao",
+                     "arquivo_origem":  "/opt/dados/bruto/vendas.csv",
+                     "destinos":  {
+                                      "csv":  "s3a://lago-dados/bruto/csv/vendas",
+                                      "json":  "s3a://lago-dados/processado/json/vendas",
+                                      "parquet":  "s3a://lago-dados/processado/parquet/vendas"
+                                  },
+                     "tempos_segundos":  {
+                                             "leitura_csv":  10.9414,
+                                             "escrita_csv_lago":  7.1,
+                                             "escrita_json":  1.1615,
+                                             "escrita_parquet":  1.7792,
+                                             "total":  22.9226
+                                         },
+                     "total_registros":  10000,
+                     "status":  "sucesso"
+                 },
+    "escalabilidade_1_worker":  {
+                                    "teste":  "escalabilidade",
+                                    "formato_origem":  "parquet",
+                                    "workers_esperados":  1,
+                                    "status":  "sucesso",
+                                    "workers_ativos":  1,
+                                    "grupos_calculados":  25,
+                                    "tempos_segundos":  {
+                                                            "leitura":  10.8142,
+                                                            "agregacao":  3.9928,
+                                                            "total":  14.807
+                                                        },
+                                    "top_5_agregacoes":  [
+                                                             {
+                                                                 "categoria":  "alimentos",
+                                                                 "regiao":  "centro",
+                                                                 "valor_total":  1148212.81,
+                                                                 "valor_medio":  2651.76,
+                                                                 "total_transacoes":  433
+                                                             },
+                                                             {
+                                                                 "categoria":  "moveis",
+                                                                 "regiao":  "sul",
+                                                                 "valor_total":  1072613.01,
+                                                                 "valor_medio":  2494.45,
+                                                                 "total_transacoes":  430
+                                                             },
+                                                             {
+                                                                 "categoria":  "moveis",
+                                                                 "regiao":  "norte",
+                                                                 "valor_total":  1066337.36,
+                                                                 "valor_medio":  2497.28,
+                                                                 "total_transacoes":  427
+                                                             },
+                                                             {
+                                                                 "categoria":  "moveis",
+                                                                 "regiao":  "leste",
+                                                                 "valor_total":  1048176.8,
+                                                                 "valor_medio":  2507.6,
+                                                                 "total_transacoes":  418
+                                                             },
+                                                             {
+                                                                 "categoria":  "livros",
+                                                                 "regiao":  "centro",
+                                                                 "valor_total":  1044425.08,
+                                                                 "valor_medio":  2440.25,
+                                                                 "total_transacoes":  428
+                                                             }
+                                                         ]
+                                },
+    "worker_interrompido":  "b29f0260b8de",
+    "status_geral":  "concluido",
+    "escalabilidade_2_workers":  {
+                                     "teste":  "escalabilidade",
+                                     "formato_origem":  "parquet",
+                                     "workers_esperados":  2,
+                                     "status":  "sucesso",
+                                     "workers_ativos":  2,
+                                     "grupos_calculados":  25,
+                                     "tempos_segundos":  {
+                                                             "leitura":  13.856,
+                                                             "agregacao":  18.3795,
+                                                             "total":  32.2355
+                                                         },
+                                     "top_5_agregacoes":  [
+                                                              {
+                                                                  "categoria":  "alimentos",
+                                                                  "regiao":  "centro",
+                                                                  "valor_total":  1148212.81,
+                                                                  "valor_medio":  2651.76,
+                                                                  "total_transacoes":  433
+                                                              },
+                                                              {
+                                                                  "categoria":  "moveis",
+                                                                  "regiao":  "sul",
+                                                                  "valor_total":  1072613.01,
+                                                                  "valor_medio":  2494.45,
+                                                                  "total_transacoes":  430
+                                                              },
+                                                              {
+                                                                  "categoria":  "moveis",
+                                                                  "regiao":  "norte",
+                                                                  "valor_total":  1066337.36,
+                                                                  "valor_medio":  2497.28,
+                                                                  "total_transacoes":  427
+                                                              },
+                                                              {
+                                                                  "categoria":  "moveis",
+                                                                  "regiao":  "leste",
+                                                                  "valor_total":  1048176.8,
+                                                                  "valor_medio":  2507.6,
+                                                                  "total_transacoes":  418
+                                                              },
+                                                              {
+                                                                  "categoria":  "livros",
+                                                                  "regiao":  "centro",
+                                                                  "valor_total":  1044425.08,
+                                                                  "valor_medio":  2440.25,
+                                                                  "total_transacoes":  428
+                                                              }
+                                                          ]
+                                 },
+    "topologia":  {
+                      "nos":  [
+                                  {
+                                      "id":  "no-1",
+                                      "container":  "spark-master",
+                                      "papel":  "Coordenador Spark"
+                                  },
+                                  {
+                                      "id":  "no-2",
+                                      "container":  "spark-worker",
+                                      "papel":  "Executor de processamento"
+                                  },
+                                  {
+                                      "id":  "no-3",
+                                      "container":  "minio",
+                                      "papel":  "Armazenamento distribuido (Data Lake)"
+                                  }
+                              ],
+                      "descricao":  "Cada container Docker simula um no independente na rede bigdata. Docker Desktop executa os containers dentro de uma VM Linux (WSL2)."
+                  },
+    "data_execucao":  "2026-06-30 08:25:05",
+    "remocao_no_2_para_1":  {
+                                "teste":  "escalabilidade",
+                                "formato_origem":  "parquet",
+                                "workers_esperados":  1,
+                                "status":  "sucesso",
+                                "workers_ativos":  1,
+                                "grupos_calculados":  25,
+                                "tempos_segundos":  {
+                                                        "leitura":  9.3081,
+                                                        "agregacao":  7.1092,
+                                                        "total":  16.4173
+                                                    },
+                                "top_5_agregacoes":  [
+                                                         {
+                                                             "categoria":  "alimentos",
+                                                             "regiao":  "centro",
+                                                             "valor_total":  1148212.81,
+                                                             "valor_medio":  2651.76,
+                                                             "total_transacoes":  433
+                                                         },
+                                                         {
+                                                             "categoria":  "moveis",
+                                                             "regiao":  "sul",
+                                                             "valor_total":  1072613.01,
+                                                             "valor_medio":  2494.45,
+                                                             "total_transacoes":  430
+                                                         },
+                                                         {
+                                                             "categoria":  "moveis",
+                                                             "regiao":  "norte",
+                                                             "valor_total":  1066337.36,
+                                                             "valor_medio":  2497.28,
+                                                             "total_transacoes":  427
+                                                         },
+                                                         {
+                                                             "categoria":  "moveis",
+                                                             "regiao":  "leste",
+                                                             "valor_total":  1048176.8,
+                                                             "valor_medio":  2507.6,
+                                                             "total_transacoes":  418
+                                                         },
+                                                         {
+                                                             "categoria":  "livros",
+                                                             "regiao":  "centro",
+                                                             "valor_total":  1044425.08,
+                                                             "valor_medio":  2440.25,
+                                                             "total_transacoes":  428
+                                                         }
+                                                     ]
+                            }
+}

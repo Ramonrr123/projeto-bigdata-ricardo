@@ -1,0 +1,8 @@
+.env
+infraestrutura/.env
+PRD_Ambiente_Big_Data_V2.pdf
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

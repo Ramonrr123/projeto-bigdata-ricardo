@@ -1,0 +1,24 @@
+{
+  "conjunto_dados": "vendas",
+  "descricao": "Transações comerciais simuladas para testes de ingestão e agregação",
+  "registros": 10000,
+  "colunas": {
+    "transacao_id": "Identificador único da transação",
+    "data": "Data da transação (ISO 8601)",
+    "categoria": "Categoria do produto",
+    "valor": "Valor monetário da transação",
+    "regiao": "Região geográfica da venda"
+  },
+  "formatos": {
+    "csv": {
+      "caminho_local": "dados/bruto/vendas.csv",
+      "caminho_lago": "s3a://lago-dados/bruto/csv/vendas"
+    },
+    "json": {
+      "caminho_lago": "s3a://lago-dados/processado/json/vendas"
+    },
+    "parquet": {
+      "caminho_lago": "s3a://lago-dados/processado/parquet/vendas"
+    }
+  }
+}
